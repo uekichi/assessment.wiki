@@ -7,6 +7,5 @@ Welcome to the assessment wiki!
 ### 制約事項
 Chromeでしか動作しません
 
-# 結果一覧
-[こちら](結果一覧)
+### 結果一覧[こちら](結果一覧)
 
