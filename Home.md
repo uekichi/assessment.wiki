@@ -8,5 +8,5 @@ Welcome to the assessment wiki!
 Chromeでしか動作しません
 
 # 結果一覧
-[こちら]結果一覧
+[こちら](結果一覧)
 
