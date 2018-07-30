@@ -7,4 +7,3 @@ Welcome to the assessment wiki!
 ### 制約事項
 Chromeでしか動作しません
 
-# Page History ボタンで編集
